@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">Vampiric Tech</h1>
 <p align="center">
-  We build tools for people and coding agents to create, run, and host web apps in <a href="https://blood-lang.org/">Blood</a>.
+  We build a web framework, a command-line toolkit, hosting and a database for people and coding agents working in <a href="https://blood-lang.org/">Blood</a>.
 </p>
 <p align="center">
   <a href="https://github.com/VampiricHQ/web">Vampiric Web</a> ·
@@ -14,7 +14,7 @@
 
 ## ![Vampiric Web](https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/headers/vampiric-web.png)
 
-**An open-source web framework written in Blood.** We want a developer and a coding agent to be able to open the same unfamiliar app and know where to make a change. The `vamp` CLI gives them a common way to generate code, run migrations, and start a server.
+**An open-source web framework written in Blood.** We want a developer and a coding agent to be able to open the same unfamiliar app and know where to make a change. Web provides the routing, data layer and application conventions. The separate [Vamp CLI](https://github.com/VampiricHQ/cli) can generate code, run migrations and start the server.
 
 Try **Night Journal**, our interactive demo, or run the experimental framework locally to explore how the pieces fit together.
 
@@ -22,7 +22,9 @@ Try **Night Journal**, our interactive demo, or run the experimental framework l
 
 ## ![Vamp CLI](https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/headers/vampiric-cli.png)
 
-**One terminal toolkit for the Vampiric ecosystem.** Create a Vampiric Web app, add extensions and run tests. Try `vamp blood` and `vamp cloud` to explore planned compiler management and hosting commands.
+**Vamp CLI is our standalone toolkit for Blood and the Vampiric ecosystem.** It has its own repository and releases. Today you can use `vamp` to create a Web app, add extensions, try Hemocortex, run tests and package a build.
+
+Our goal is to make Vamp CLI **the [Vite+](https://viteplus.dev/guide/) of the Blood ecosystem**. We want developers to manage Blood versions across projects, including ones that don’t use Web. Try `vamp blood` and `vamp cloud` to preview the planned toolchain and deployment commands.
 
 [CLI](https://github.com/VampiricHQ/cli) · [Linux x64 release](https://github.com/VampiricHQ/cli/releases/latest) · [Roadmap](https://github.com/VampiricHQ/cli/blob/main/ROADMAP.md)
 
