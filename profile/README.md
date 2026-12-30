@@ -11,7 +11,7 @@
   <a href="https://hemocortex.com/">Hemocortex</a>
 </p>
 
-## <img src="https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/logos/vampiric-web.svg" width="30" height="30" align="absmiddle" alt="">&nbsp; Vampiric Web
+## ![Vampiric Web](https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/headers/vampiric-web.png)
 
 **An open-source web framework written in Blood.** We want a developer and a coding agent to be able to open the same unfamiliar app and know where to make a change. The `vamp` CLI gives them a common way to generate code, run migrations, and start a server.
 
@@ -19,7 +19,7 @@ Try **Night Journal**, our interactive demo, or run the experimental framework l
 
 [Framework](https://github.com/VampiricHQ/vampiric-web) · [Documentation](https://vampiric-web.voxel-north-technologies-inc.workers.dev/docs/) · [Try Night Journal](https://vampiric-web.voxel-north-technologies-inc.workers.dev/demo/) · [Roadmap](https://github.com/VampiricHQ/vampiric-web/blob/main/ROADMAP.md)
 
-## <img src="https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/logos/vampiric-cloud.svg" width="30" height="30" align="absmiddle" alt="">&nbsp; Vampiric Cloud
+## ![Vampiric Cloud](https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/headers/vampiric-cloud.png)
 
 **An optional home for your apps.** We're designing three services you can use independently. Build a site in the browser, connect any frontend to a managed backend powered by Hemocortex, or deploy a Blood app from GitHub.
 
@@ -27,7 +27,7 @@ Cloud is **pre-pilot**. The deployment and table editor demos are live. Managed 
 
 [Explore the Cloud demos](https://vampiric.cloud/)
 
-## <img src="https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/logos/hemocortex.svg" width="30" height="30" align="absmiddle" alt="">&nbsp; Hemocortex
+## ![Hemocortex](https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/headers/hemocortex.png)
 
 **An experimental relational database written in Blood.** The same engine runs inside your app or as a separate server. We're testing how much work a complete web app can handle on 512 MB to 4 GB of memory, and whether committed data survives a crash.
 
