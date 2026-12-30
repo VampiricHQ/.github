@@ -6,7 +6,7 @@
   We build tools for people and coding agents to create, run, and host web apps in <a href="https://blood-lang.org/">Blood</a>.
 </p>
 <p align="center">
-  <a href="https://github.com/VampiricHQ/vampiric-web">Vampiric Web</a> ·
+  <a href="https://github.com/VampiricHQ/web">Vampiric Web</a> ·
   <a href="https://vampiric.cloud/">Vampiric Cloud</a> ·
   <a href="https://hemocortex.com/">Hemocortex</a>
 </p>
@@ -17,7 +17,7 @@
 
 Try **Night Journal**, our interactive demo, or run the experimental framework locally to explore how the pieces fit together.
 
-[Framework](https://github.com/VampiricHQ/vampiric-web) · [Documentation](https://vampiric-web.voxel-north-technologies-inc.workers.dev/docs/) · [Try Night Journal](https://vampiric-web.voxel-north-technologies-inc.workers.dev/demo/) · [Roadmap](https://github.com/VampiricHQ/vampiric-web/blob/main/ROADMAP.md)
+[Framework](https://github.com/VampiricHQ/web) · [Documentation](https://vampiric-web.voxel-north-technologies-inc.workers.dev/docs/) · [Try Night Journal](https://vampiric-web.voxel-north-technologies-inc.workers.dev/demo/) · [Roadmap](https://github.com/VampiricHQ/web/blob/main/ROADMAP.md)
 
 ## ![Vampiric Cloud](https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/headers/vampiric-cloud.png)
 
