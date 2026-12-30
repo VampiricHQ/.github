@@ -7,6 +7,7 @@
 </p>
 <p align="center">
   <a href="https://github.com/VampiricHQ/web">Vampiric Web</a> ·
+  <a href="https://github.com/VampiricHQ/cli">Vamp CLI</a> ·
   <a href="https://vampiric.cloud/">Vampiric Cloud</a> ·
   <a href="https://hemocortex.com/">Hemocortex</a>
 </p>
@@ -18,6 +19,12 @@
 Try **Night Journal**, our interactive demo, or run the experimental framework locally to explore how the pieces fit together.
 
 [Framework](https://github.com/VampiricHQ/web) · [Documentation](https://vampiric-web.voxel-north-technologies-inc.workers.dev/docs/) · [Try Night Journal](https://vampiric-web.voxel-north-technologies-inc.workers.dev/demo/) · [Roadmap](https://github.com/VampiricHQ/web/blob/main/ROADMAP.md)
+
+## ![Vamp CLI](https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/headers/vampiric-cli.png)
+
+**One terminal toolkit for the Vampiric ecosystem.** Create a Vampiric Web app, add extensions and run tests. Try `vamp blood` and `vamp cloud` to explore planned compiler management and hosting commands.
+
+[CLI](https://github.com/VampiricHQ/cli) · [Linux x64 release](https://github.com/VampiricHQ/cli/releases/latest) · [Roadmap](https://github.com/VampiricHQ/cli/blob/main/ROADMAP.md)
 
 ## ![Vampiric Cloud](https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/headers/vampiric-cloud.png)
 
