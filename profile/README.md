@@ -27,7 +27,7 @@ Our goal is to make Vamp CLI **the [Vite+](https://viteplus.dev/guide/) of the B
 
 [CLI](https://github.com/VampiricHQ/cli) · [Linux x64 release](https://github.com/VampiricHQ/cli/releases/latest) · [Roadmap](https://github.com/VampiricHQ/cli/blob/main/ROADMAP.md)
 
-## ![Vampiric Cloud](https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/headers/vampiric-cloud.png)
+## ![Vampiric Cloud](https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/headers/vampiric-cloud.svg)
 
 **An optional home for your apps.** We're designing three services you can use independently. Build a site in the browser, connect any frontend to a managed backend powered by Hemocortex, or deploy a Blood app from GitHub.
 
