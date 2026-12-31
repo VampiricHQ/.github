@@ -35,7 +35,7 @@ Cloud is **pre-pilot**. The deployment and table editor demos are live. Managed 
 
 [Explore the Cloud demos](https://vampiric.cloud/)
 
-## ![Hemocortex](https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/headers/hemocortex.png)
+## ![Hemocortex](https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/headers/hemocortex.svg)
 
 **An experimental relational database written in Blood.** The same engine runs inside your app or as a separate server. We're testing how much work a complete web app can handle on 512 MB to 4 GB of memory, and whether committed data survives a crash.
 
