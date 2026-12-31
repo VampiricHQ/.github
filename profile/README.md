@@ -6,7 +6,8 @@
   We build a web framework, a command-line toolkit, hosting and a database for people and coding agents working in <a href="https://blood-lang.org/">Blood</a>.
 </p>
 <p align="center">
-  <a href="https://github.com/VampiricHQ/web">Vampiric Web</a> ·
+  <a href="https://vampiric.tech/">Vampiric Tech</a> ·
+  <a href="https://vampiric.dev/">Vampiric Web</a> ·
   <a href="https://github.com/VampiricHQ/cli">Vamp CLI</a> ·
   <a href="https://vampiric.cloud/">Vampiric Cloud</a> ·
   <a href="https://hemocortex.com/">Hemocortex</a>
@@ -18,7 +19,7 @@
 
 Try **Night Journal**, our interactive demo, or run the experimental framework locally to explore how the pieces fit together.
 
-[Framework](https://github.com/VampiricHQ/web) · [Documentation](https://vampiric-web.voxel-north-technologies-inc.workers.dev/docs/) · [Try Night Journal](https://vampiric-web.voxel-north-technologies-inc.workers.dev/demo/) · [Roadmap](https://github.com/VampiricHQ/web/blob/main/ROADMAP.md)
+[Framework](https://github.com/VampiricHQ/web) · [Documentation](https://vampiric.dev/docs/) · [Try Night Journal](https://vampiric.dev/demo/) · [Roadmap](https://github.com/VampiricHQ/web/blob/main/ROADMAP.md)
 
 ## ![Vamp CLI](https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/headers/vampiric-cli.png)
 
@@ -43,6 +44,8 @@ Cloud is **pre-pilot**. The deployment and table editor demos are live. Managed 
 You can run the database locally, try the recovery verifier, and inspect the evidence behind our results.
 
 [Database](https://github.com/VampiricHQ/hemocortex) · [Quickstart](https://github.com/VampiricHQ/hemocortex/blob/main/releases/0.0.1/QUICKSTART.md) · [Crash recovery tests](https://github.com/VampiricHQ/hemocortex/blob/main/spec/crash-evidence.md) · [Roadmap](https://github.com/VampiricHQ/hemocortex/blob/main/ROADMAP.md)
+
+Vampiric is a division of [Voxel North Technologies Inc.](https://voxelnorth.com/). Read the development notes at [Maplepreneur](https://maplepreneur.ca/).
 
 ## Get involved
 
