@@ -5,9 +5,9 @@
 </p>
 <p align="center">
   <a href="https://vampiric.tech/">Vampiric Tech</a> ·
-  <a href="https://vampiric.dev/">Vampiric Web</a> ·
+  <a href="https://vampiric.dev/"><img width="18" height="18" src="https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/logos/vampiric-site-animated.svg" alt=""> Vampiric Web</a> ·
   <a href="https://github.com/VampiricHQ/cli">Vamp CLI</a> ·
-  <a href="https://vampiric.cloud/">Vampiric Cloud</a> ·
+  <a href="https://vampiric.cloud/"><img width="18" height="18" src="https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/logos/vampiriccloud-site-animated.svg" alt=""> Vampiric Cloud</a> ·
   <a href="https://hemocortex.com/">Hemocortex</a>
 </p>
 
