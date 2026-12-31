@@ -19,7 +19,7 @@ Try **Night Journal**, our interactive demo, or run the experimental framework l
 
 [Framework](https://github.com/VampiricHQ/web) · [Documentation](https://vampiric.dev/docs/) · [Try Night Journal](https://vampiric.dev/demo/) · [Roadmap](https://github.com/VampiricHQ/web/blob/main/ROADMAP.md)
 
-## ![Vamp CLI](https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/headers/vampiric-cli.png)
+## ![Vamp CLI](https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/headers/vampiric-cli.svg)
 
 **Vamp CLI is our standalone toolkit for Blood and the Vampiric ecosystem.** It has its own repository and releases. Today you can use `vamp` to create a Web app, add extensions, try Hemocortex, run tests and package a build.
 
