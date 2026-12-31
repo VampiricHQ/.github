@@ -1,7 +1,5 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/VampiricHQ/vampiric.tech/main/public/brand/mark.png" width="112" alt="">
-</p>
-<h1 align="center">Vampiric Tech</h1>
+# ![Vampiric Tech](https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/headers/vampiric-tech.svg)
+
 <p align="center">
   We build a web framework, a command-line toolkit, hosting and a database for people and coding agents working in <a href="https://blood-lang.org/">Blood</a>.
 </p>
@@ -13,7 +11,7 @@
   <a href="https://hemocortex.com/">Hemocortex</a>
 </p>
 
-## ![Vampiric Web](https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/headers/vampiric-web.png)
+## ![Vampiric Web](https://raw.githubusercontent.com/VampiricHQ/.github/main/profile/headers/vampiric-web.svg)
 
 **An open-source web framework written in Blood.** We want a developer and a coding agent to be able to open the same unfamiliar app and know where to make a change. Web provides the routing, data layer and application conventions. The separate [Vamp CLI](https://github.com/VampiricHQ/cli) can generate code, run migrations and start the server.
 
